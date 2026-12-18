@@ -1,4 +1,4 @@
-@bot.tree.command(name="spam", description="スパムをする")
+@bot.tree.command(name="start", description="メッセージ送信を開始")
 @app_commands.user_install
 @app_commands.guild_only
 @app_commands.private_channel_only
