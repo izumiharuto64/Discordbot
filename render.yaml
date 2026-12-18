@@ -1,9 +1,0 @@
-services:
-  - type: worker
-    name: discord-bot
-    runtime: python
-    buildCommand: pip install -r requirements.txt
-    startCommand: python userinstall.py
-    envVars:
-      - key: DISCORD_TOKEN
-        sync: false  # 実際の値はダッシュボードで入力
