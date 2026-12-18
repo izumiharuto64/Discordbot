@@ -1,6 +1,5 @@
 @bot.tree.command(name="help", description="メッセージ送信を開始")
 @app_commands.user_install
-@app_commands.guild_only
 @app_commands.private_channel_only
 async def send_messages(interaction: discord.Interaction):
     await interaction.response.send_message("開始します！", ephemeral=True)
